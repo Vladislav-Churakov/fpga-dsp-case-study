@@ -1,88 +1,106 @@
 ![FPGA DSP Engineering](banner.png)
+
 # FPGA DSP — From Mathematical Model to Hardware
 
-**Engineering case study · Professional R&D project · 2023**
+![Verilog](https://img.shields.io/badge/HDL-Verilog-007ACC?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/IDE-Vivado-E01F27?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/Model-MATLAB-ED8B00?style=for-the-badge)
+![FPGA](https://img.shields.io/badge/Platform-FPGA-238636?style=for-the-badge)
 
-`Verilog HDL` · `FPGA` · `Xilinx Vivado` · `MATLAB` · `DSP` · `IP Cores`
+![Status](https://img.shields.io/badge/Status-Hardware_Validated-success)
+![Year](https://img.shields.io/badge/Year-2023-blue)
+![Type](https://img.shields.io/badge/Type-Professional_R%26D-purple)
 
-[Русская версия](README.ru.md) · [Verification & results](docs/verification.md)
-
----
-
-## Overview
-
-In 2023, I worked on a professional FPGA-based digital signal processing project related to GNSS (GPS) interference suppression. The engineering objective was to translate an investigated mathematical approach into a hardware prototype and evaluate its behavior against a reference model.
-
-**Outcome:** during bench testing, the implementation on physical FPGA hardware reproduced the behavior of the MATLAB reference model, according to my project recollection. The work concluded at this prototype-validation stage.
-
-This repository is a retrospective engineering case study, not a release of the original implementation.
-
-## My contribution
-
-- Investigated a mathematical approach provided in part by the project team and independently developed parts of the solution.
-- Implemented custom RTL modules in Verilog HDL.
-- Developed custom IP cores and worked with existing IP components in Xilinx Vivado.
-- Worked with test data generated in MATLAB and stored in FPGA memory.
-- Deployed the design to physical FPGA hardware and evaluated its behavior against the reference model.
-
-## Development journey
-
-```mermaid
-flowchart LR
-    A["Research & requirements"] --> B["RTL development"]
-    B --> C["Functional verification"]
-    C --> D["FPGA prototype"]
-    D --> E["Hardware validation"]
-```
-
-*Development milestones, not a system architecture or signal-processing diagram.*
-
-| Period | Activity |
-| --- | --- |
-| September 2023 | Early development and verification experiments |
-| October–November 2023 | RTL development, IP integration and component testing |
-| December 2023 | Prototype evaluation and engineering report |
-
-The timeline is reconstructed from dates in the retained source files and report.
-
-## Engineering skills
-
-| Area | Experience |
-| --- | --- |
-| RTL design | Verilog HDL, custom digital logic |
-| FPGA development | Xilinx Vivado, IP core development and integration |
-| DSP | Translating mathematical requirements into hardware-oriented logic |
-| Verification | Verilog testbenches, MATLAB reference data |
-| Hardware | FPGA deployment, embedded memory, bench evaluation |
-
-## Results and scope
-
-| Milestone | Evidence / status |
-| --- | --- |
-| RTL development | Retained source files |
-| Functional verification | Retained testbenches and modeling figures |
-| Physical FPGA deployment | Confirmed by personal recollection and historical report |
-| Reference-model agreement | Qualitative result reported from personal recollection |
-| Quantitative accuracy / performance | Not established in the available records |
-| Field validation | Not performed or documented within the scope of this case study |
-
-The project ended after hardware validation. It was a research prototype, not a field-qualified product. I do not claim a measured interference suppression level, bit-exact agreement, throughput, or production readiness.
-
-For additional context, see [Verification & results](docs/verification.md).
-
-## Engineering takeaways
-
-- A hardware prototype is best assessed against a clearly defined reference.
-- RTL development, functional verification and hardware validation are distinct milestones.
-- Qualitative agreement is meaningful, but should not be confused with quantified performance.
-- A retrospective is more useful when it separates completed work from unverified claims.
-
-## Repository scope
-
-This public-facing case study is intentionally documentation-only. Original employer-owned RTL, test vectors, mathematical details, hardware captures and internal reports are excluded. No permission to redistribute those materials is assumed.
-
-The focus is my engineering contribution and the demonstrated development milestone, rather than the disclosure of an employer's implementation.
+[Русская версия](README.ru.md)
 
 ---
 
-**Project status:** historical hardware-validated research prototype · 2023
+## Project Overview
+
+This case study presents my professional FPGA engineering experience gained during an R&D project in 2023.
+
+The original engineering task involved implementing a digital signal processing algorithm related to GPS interference suppression on FPGA hardware.
+
+My work covered algorithm investigation, custom RTL development, IP core integration, functional verification, and hardware validation.
+
+## Key Result
+
+> The FPGA implementation reproduced the behavior of the MATLAB reference model during hardware testing.
+
+The project concluded at the hardware prototype validation stage.
+
+## My Contribution
+
+- Investigation of the mathematical approach.
+- Independent development of parts of the solution.
+- RTL development using Verilog HDL.
+- Development of custom IP cores.
+- Integration of Xilinx IP components.
+- Working with MATLAB-generated test data.
+- Functional verification.
+- Deployment and testing on physical FPGA hardware.
+
+## Development Workflow
+
+| Stage | Description | Status |
+|---|---|---|
+| 01 | Problem definition | Completed |
+| 02 | Algorithm investigation | Completed |
+| 03 | Verilog RTL development | Completed |
+| 04 | IP core integration | Completed |
+| 05 | Functional verification | Performed |
+| 06 | FPGA deployment | Completed |
+| 07 | Hardware validation | Completed |
+
+## Technology Stack
+
+| Area | Technologies |
+|---|---|
+| Hardware description | Verilog HDL |
+| Development environment | Xilinx Vivado |
+| Mathematical reference | MATLAB |
+| Hardware platform | FPGA |
+| Application domain | Digital Signal Processing |
+| Verification | Testbenches, hardware testing |
+| Hardware debugging | Integrated Logic Analyzer (ILA) |
+
+## Hardware Validation
+
+The developed design was deployed on physical FPGA hardware.
+
+MATLAB-generated test samples were used for experimental verification.
+
+Hardware behavior was evaluated against the mathematical reference model.
+
+## Results and Limitations
+
+### Achievements
+
+- Hardware implementation of the investigated mathematical approach.
+- Development of custom RTL modules and IP cores.
+- Successful FPGA deployment.
+- Qualitative agreement with the MATLAB reference model.
+
+### Limitations
+
+- Quantitative accuracy metrics are not available.
+- Real-world field validation was not documented.
+- Production readiness was not evaluated.
+
+## Engineering Experience
+
+This project provided practical experience in translating mathematical requirements into hardware logic, developing reusable RTL components, integrating IP cores, and validating an FPGA prototype against a reference model.
+
+## Repository Scope
+
+This repository is a retrospective engineering case study.
+
+Original employer-owned source code, proprietary algorithms, internal documentation, and experimental data are not distributed.
+
+---
+
+**Project year:** 2023
+
+**Project type:** Professional R&D
+
+**Project status:** Hardware-validated research prototype
