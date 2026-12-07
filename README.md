@@ -1,3 +1,4 @@
+![FPGA DSP Engineering](banner.png)
 # FPGA DSP — From Mathematical Model to Hardware
 
 **Engineering case study · Professional R&D project · 2023**
