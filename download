@@ -1,0 +1,22 @@
+# Keep employer-owned project materials out of this documentation-only repository
+*.rar
+*.zip
+*.doc
+*.docx
+*.xpr
+*.v
+*.sv
+*.vhd
+*.bit
+*.bin
+*.coe
+*.mem
+*.mat
+*.wdb
+*.xci
+*.ltx
+/private/
+/originals/
+/rtl/
+/ip/
+/testbench/
