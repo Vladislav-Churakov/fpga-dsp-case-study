@@ -1,32 +1,70 @@
-# Historical RTL excerpts and hardware validation (2023)
+# Historical RTL & Hardware Validation
 
-This directory contains selected archival Verilog files and original hardware-debug screenshots from a professional FPGA DSP research project. The files are presented as historical engineering evidence, not as a complete reproducible design.
+> Original engineering materials from the 2023 FPGA DSP research project.
 
-## Selected source files
+## Overview
 
-| File | Purpose |
-| --- | --- |
-| [`complex_conjugate.v`](rtl/complex_conjugate.v) | Signed complex arithmetic |
-| [`complex_signal.v`](rtl/complex_signal.v) | Memory-backed complex test-signal source |
-| [`FFT.v`](rtl/FFT.v) | Wrapper for a Xilinx FFT IP core |
-| [`cordic_sqrt.v`](rtl/cordic_sqrt.v) | Wrapper for a Xilinx CORDIC IP core |
+This directory presents selected original Verilog modules,
+testbenches, and hardware validation captures from my
+professional FPGA development experience.
 
-The [`testbench`](testbench/) directory contains corresponding historical stimulus-based testbenches for the signal source and the two IP wrappers. These excerpts have not been modified or re-simulated for this repository. The vendor IP configurations and memory initialization files required by some of them are not included. The FFT excerpt represents an experiment, not evidence of use in the final design. The IP cores themselves are not claimed as original implementations.
+## RTL Source Code
 
-## Hardware validation
+| Module | Description |
+|---|---|
+| [complex_conjugate.v](rtl/complex_conjugate.v) | Signed complex arithmetic |
+| [complex_signal.v](rtl/complex_signal.v) | Memory-backed complex signal source |
+| [FFT.v](rtl/FFT.v) | Xilinx FFT IP core wrapper |
+| [cordic_sqrt.v](rtl/cordic_sqrt.v) | Xilinx CORDIC IP core wrapper |
 
-The original December 2023 report includes the following two captures in its hardware-testing section. They are archival evidence of FPGA debugging with an Integrated Logic Analyzer, not newly generated plots.
+## Verification
 
-![Original hardware capture 1](images/hardware-ila-01.png)
+The [testbench](testbench/) directory contains original
+Verilog testbenches developed during the project.
 
-*Figure 1. Original hardware-debug capture, December 2023.*
+These files are preserved as historical development
+artifacts and have not been re-simulated.
 
-![Original hardware capture 2](images/hardware-ila-02.png)
+Some modules require additional Xilinx IP configurations
+and memory initialization files.
 
-*Figure 2. Second original hardware-debug capture, December 2023.*
+The FFT module represents an experimental part of
+the development process.
 
-The project author recalls that the hardware implementation reproduced the behavior of the MATLAB reference model. The captures alone do not establish numerical agreement, suppression efficiency, or field performance. No new hardware validation was performed for this retrospective.
+## Hardware Validation
 
-## Scope
+The following screenshots were captured during physical
+FPGA testing in December 2023 using Xilinx Vivado ILA.
 
-Selected excerpts only; the complete system, original technical documentation and vendor-generated IP are not distributed.
+### Hardware Debug Capture 01
+
+![Hardware validation 01](images/hardware-ila-01.png)
+
+*Figure 1. Original FPGA hardware debug capture.*
+
+### Hardware Debug Capture 02
+
+![Hardware validation 02](images/hardware-ila-02.png)
+
+*Figure 2. Original hardware validation waveform.*
+
+## Results
+
+During the original hardware experiments, the FPGA
+implementation reproduced the behavior of the MATLAB
+reference model, according to my recollection.
+
+Quantitative accuracy and interference suppression
+metrics are not available.
+
+## Scope and Limitations
+
+- Selected original RTL modules and testbenches.
+- Original hardware debugging screenshots.
+- No newly generated experimental results.
+- No complete production implementation.
+- Standalone build reproducibility has not been verified.
+
+---
+
+[Back to project overview](../README.md)
